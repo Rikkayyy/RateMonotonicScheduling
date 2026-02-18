@@ -1,0 +1,9 @@
+# Compiled binaries
+PA1/main
+PA2/main
+PA2/client
+PA2/server
+PA3/main
+
+# macOS
+.DS_Store
